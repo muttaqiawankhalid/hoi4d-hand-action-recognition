@@ -1,0 +1,88 @@
+
+===== IDEA 1: 1161 samples, 756 features, missing=0, duplicates=0 =====
+Split samples: train=678 val=210 test=273
+Test objects: C12_N13, C13_N40, C1_N48, C12_N18
+VAL  Baseline      acc=0.176 macroF1=0.023
+VAL  LogReg        acc=0.662 macroF1=0.385
+VAL  SVM           acc=0.667 macroF1=0.345
+VAL  RandomForest  acc=0.690 macroF1=0.403
+TEST Baseline      acc=0.176 macroF1=0.027
+TEST RandomForest  acc=0.744 macroF1=0.493
+CV5  Baseline      acc=0.175 macroF1=0.021
+CV5  LogReg        acc=0.643 macroF1=0.389
+CV5  SVM           acc=0.663 macroF1=0.302
+CV5  RandomForest  acc=0.691 macroF1=0.391
+              precision    recall  f1-score   support
+
+       carry      0.532     0.612     0.569       134
+       close      0.500     0.067     0.118        15
+         cut      0.000     0.000     0.000         8
+        dump      1.000     0.111     0.200         9
+       grasp      0.645     0.839     0.729       180
+        open      0.000     0.000     0.000        19
+      pickup      0.593     0.663     0.626       169
+       press      0.000     0.000     0.000        10
+        pull      0.000     0.000     0.000        16
+        push      0.500     0.059     0.105        17
+     putdown      0.627     0.716     0.669       162
+    reachout      0.905     0.798     0.848       203
+        rest      0.900     0.692     0.783        26
+        stop      0.832     0.819     0.825       193
+
+    accuracy                          0.691      1161
+   macro avg      0.502     0.384     0.391      1161
+weighted avg      0.673     0.691     0.671      1161
+
+CV5  RF without energy acc=0.692 macroF1=0.376
+Frames per segment:
+count    1161.000000
+mean       20.356589
+std        12.905104
+min         4.000000
+25%        10.000000
+50%        18.000000
+75%        27.000000
+max        89.000000
+Processed sample:
+ object    event  n_frames   R_s0_mean   R_s1_mean   R_s2_mean   R_s3_mean
+C14_N21 reachout        29 1021.379310 1065.655172  988.413793 1030.275862
+C14_N21    press        13  997.692308  991.461538  970.307692  953.769231
+C14_N21     open        43 1049.348837  782.488372 1009.255814  744.651163
+C14_N21    close        39 1038.641026  844.230769  999.615385  815.692308
+C14_N21     stop        11  999.272727 1045.545455  973.818182 1011.000000
+
+===== IDEA 2: 1161 samples, 720 features, missing=0, duplicates=0 =====
+Split samples: train=678 val=210 test=273
+Test objects: C12_N13, C13_N40, C1_N48, C12_N18
+VAL  Baseline      acc=0.176 macroF1=0.023
+VAL  LogReg        acc=0.567 macroF1=0.273
+VAL  SVM           acc=0.567 macroF1=0.268
+VAL  RandomForest  acc=0.600 macroF1=0.329
+TEST Baseline      acc=0.176 macroF1=0.027
+TEST RandomForest  acc=0.641 macroF1=0.335
+CV5  Baseline      acc=0.175 macroF1=0.021
+CV5  LogReg        acc=0.542 macroF1=0.336
+CV5  SVM           acc=0.569 macroF1=0.253
+CV5  RandomForest  acc=0.600 macroF1=0.311
+              precision    recall  f1-score   support
+
+       carry      0.507     0.552     0.529       134
+       close      0.000     0.000     0.000        15
+         cut      0.000     0.000     0.000         8
+        dump      1.000     0.111     0.200         9
+       grasp      0.672     0.878     0.761       180
+        open      0.000     0.000     0.000        19
+      pickup      0.519     0.574     0.545       169
+       press      0.000     0.000     0.000        10
+        pull      0.000     0.000     0.000        16
+        push      0.000     0.000     0.000        17
+     putdown      0.472     0.623     0.537       162
+    reachout      0.730     0.680     0.704       203
+        rest      1.000     0.269     0.424        26
+        stop      0.680     0.627     0.652       193
+
+    accuracy                          0.600      1161
+   macro avg      0.399     0.308     0.311      1161
+weighted avg      0.575     0.600     0.576      1161
+
+CV5  RF without energy acc=0.586 macroF1=0.294
